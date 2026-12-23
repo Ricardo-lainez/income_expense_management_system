@@ -1,0 +1,16 @@
+{
+  "sourceDocxSHA256": "38c6189429708c5075cef4a94a212ee0e08d80d47b9e5efd60b1c20a54feed31",
+  "sourceXlsxSHA256": "73eb0bc4a0d6bda7bc7bcda99409cab44571b3393dccc08253d76d32cdf5824f",
+  "originalsUnchanged": true,
+  "pages": 16,
+  "figurePages": {
+    "1": 4,
+    "2": 5,
+    "3": 10,
+    "4": 10,
+    "5": 11,
+    "6": 14
+  },
+  "insertedScreenshots": 5,
+  "originalChart": 1
+}

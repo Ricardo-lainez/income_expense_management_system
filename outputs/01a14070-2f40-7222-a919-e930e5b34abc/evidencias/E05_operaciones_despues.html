@@ -1,0 +1,15 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>body{margin:0;background:#fff;color:#111;font:23px Arial}main{box-sizing:border-box;width:1500px;padding:28px}h1{font-size:28px;margin:0 0 14px}p{margin:10px 0 18px;font-size:21px}pre{font:24px/1.35 Consolas,monospace;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.command{font-size:25px;font-weight:600}.note{font-size:19px;color:#444}</style><main><h1>Diagnóstico real de operaciones despues</h1><pre class="command">node qa/pdca/profile.mjs despues</pre><pre>┌─────────┬─────────┬────────┬────────────┬───────────┬──────┬───────┐
+│ (index) │ request │ status │ categories │ updateOne │ find │ total │
+├─────────┼─────────┼────────┼────────────┼───────────┼──────┼───────┤
+│ 0       │ 1       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 1       │ 2       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 2       │ 3       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 3       │ 4       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 4       │ 5       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 5       │ 6       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 6       │ 7       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 7       │ 8       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 8       │ 9       │ 200    │ 8          │ 0         │ 1    │ 1     │
+│ 9       │ 10      │ 200    │ 8          │ 0         │ 1    │ 1     │
+└─────────┴─────────┴────────┴────────────┴───────────┴──────┴───────┘
+Version despues: 10 operaciones para 10 GET.</pre><p class="note">Fuente: operaciones_despues.log. API y MongoDB locales con datos de prueba.</p></main>

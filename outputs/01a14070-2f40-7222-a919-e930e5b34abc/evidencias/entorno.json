@@ -1,0 +1,10 @@
+{
+  "fecha": "2026-10-15T12:26:33.8599369-05:00",
+  "node": "v22.20.0",
+  "java": "openjdk version \"17.0.17\" 2025-10-21\r\nOpenJDK Runtime Environment Temurin-17.0.17+10 (build 17.0.17+10)\r\nOpenJDK 64-Bit Server VM Temurin-17.0.17+10 (build 17.0.17+10, mixed mode, sharing)",
+  "sistema": "Microsoft Windows 11 Home",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "memoriaGB": 15.7,
+  "commit": "1382976b11fb8c00f0d042442297ac7b64e7fd00",
+  "entorno": "API, MongoDB y JMeter en el mismo equipo; datos sinteticos"
+}

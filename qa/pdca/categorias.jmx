@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+ <hashTree>
+  <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="PDCA categorias local" enabled="true">
+   <boolProp name="TestPlan.functional_mode">false</boolProp>
+   <elementProp name="TestPlan.user_defined_variables" elementType="Arguments"><collectionProp name="Arguments.arguments"/></elementProp>
+  </TestPlan>
+  <hashTree>
+   <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Clientes sincronizados" enabled="true">
+    <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+    <elementProp name="ThreadGroup.main_controller" elementType="LoopController"><boolProp name="LoopController.continue_forever">false</boolProp><stringProp name="LoopController.loops">${__P(loops,30)}</stringProp></elementProp>
+    <stringProp name="ThreadGroup.num_threads">${__P(threads,10)}</stringProp><stringProp name="ThreadGroup.ramp_time">0</stringProp><boolProp name="ThreadGroup.scheduler">false</boolProp>
+   </ThreadGroup>
+   <hashTree>
+    <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="Asignar cuenta fija al hilo" enabled="true">
+     <stringProp name="scriptLanguage">groovy</stringProp><stringProp name="cacheKey">true</stringProp><stringProp name="script">if (vars.get('token') == null) { def row = new File(props.get('tokens')).readLines('UTF-8')[ctx.getThreadNum()].split(','); vars.put('token',row[0]);vars.put('ids',row[1]); }</stringProp>
+    </JSR223PreProcessor><hashTree/>
+    <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="JWT local" enabled="true"><collectionProp name="HeaderManager.headers"><elementProp name="Authorization" elementType="Header"><stringProp name="Header.name">Authorization</stringProp><stringProp name="Header.value">Bearer ${token}</stringProp></elementProp></collectionProp></HeaderManager><hashTree/>
+    <SyncTimer guiclass="TestBeanGUI" testclass="SyncTimer" testname="Sincronizar todos los hilos por iteracion" enabled="true"><intProp name="groupSize">0</intProp><longProp name="timeoutInMs">10000</longProp></SyncTimer><hashTree/>
+    <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET categorias expense" enabled="true">
+     <elementProp name="HTTPsampler.Arguments" elementType="Arguments"><collectionProp name="Arguments.arguments"/></elementProp>
+     <stringProp name="HTTPSampler.domain">127.0.0.1</stringProp><stringProp name="HTTPSampler.port">5055</stringProp><stringProp name="HTTPSampler.protocol">http</stringProp><stringProp name="HTTPSampler.path">/api/categories?type=expense</stringProp><stringProp name="HTTPSampler.method">GET</stringProp><boolProp name="HTTPSampler.follow_redirects">false</boolProp><boolProp name="HTTPSampler.use_keepalive">true</boolProp><stringProp name="HTTPSampler.connect_timeout">5000</stringProp><stringProp name="HTTPSampler.response_timeout">10000</stringProp>
+    </HTTPSamplerProxy>
+    <hashTree>
+     <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="HTTP 200 contenido orden y aislamiento" enabled="true">
+      <stringProp name="scriptLanguage">groovy</stringProp><stringProp name="cacheKey">true</stringProp><stringProp name="script">try { def body=new groovy.json.JsonSlurper().parseText(prev.getResponseDataAsString()); if(prev.getResponseCode()!='200' || body.success!=true || body.data.size()!=8 || !body.data.every { it.type=='expense' } || body.data.collect { it.id }.join(';')!=vars.get('ids')) { AssertionResult.setFailure(true);AssertionResult.setFailureMessage('Respuesta distinta del conjunto esperado de 8 categorias del usuario'); } } catch(Exception ex) { AssertionResult.setFailure(true);AssertionResult.setFailureMessage(ex.toString()); }</stringProp>
+     </JSR223Assertion><hashTree/>
+    </hashTree>
+   </hashTree>
+  </hashTree>
+ </hashTree>
+</jmeterTestPlan>

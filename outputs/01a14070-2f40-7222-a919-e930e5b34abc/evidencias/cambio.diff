@@ -1,0 +1,12 @@
+diff --git a/tmp/pdca-pilot/antes/backend/src/services/categoryService.js b/tmp/pdca-pilot/despues/backend/src/services/categoryService.js
+index e2dfc30..739d0c9 100644
+--- a/tmp/pdca-pilot/antes/backend/src/services/categoryService.js
++++ b/tmp/pdca-pilot/despues/backend/src/services/categoryService.js
+@@ -114,7 +114,6 @@ class CategoryService {
+   }
+ 
+   async getUserCategories(userId, filters = {}) {
+-    await ensureDefaultCategoriesForUser(userId);
+ 
+     const query = { userId };
+ 

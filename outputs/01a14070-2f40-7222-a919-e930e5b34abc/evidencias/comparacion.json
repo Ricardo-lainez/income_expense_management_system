@@ -1,0 +1,239 @@
+{
+  "date": "2026-10-15T17:29:56.198Z",
+  "percentileEstimator": "R-6 legacy p*(n+1), interpolacion lineal; comparar con statistics.json del dashboard JMeter",
+  "runs": [
+    {
+      "version": "antes",
+      "threads": 1,
+      "repeat": 1,
+      "samples": 30,
+      "errors": 0,
+      "p50": 9,
+      "p95": 20.799999999999983,
+      "mean": 9.4,
+      "requestsPerSecond": 60.72874493927125
+    },
+    {
+      "version": "antes",
+      "threads": 1,
+      "repeat": 2,
+      "samples": 30,
+      "errors": 0,
+      "p50": 6,
+      "p95": 22.849999999999977,
+      "mean": 6.9,
+      "requestsPerSecond": 67.72009029345372
+    },
+    {
+      "version": "antes",
+      "threads": 1,
+      "repeat": 3,
+      "samples": 30,
+      "errors": 0,
+      "p50": 5,
+      "p95": 22.649999999999974,
+      "mean": 6.033333333333333,
+      "requestsPerSecond": 84.03361344537815
+    },
+    {
+      "version": "antes",
+      "threads": 5,
+      "repeat": 1,
+      "samples": 150,
+      "errors": 0,
+      "p50": 19,
+      "p95": 40.44999999999999,
+      "mean": 22.733333333333334,
+      "requestsPerSecond": 150.6024096385542
+    },
+    {
+      "version": "antes",
+      "threads": 5,
+      "repeat": 2,
+      "samples": 150,
+      "errors": 0,
+      "p50": 25,
+      "p95": 45.44999999999999,
+      "mean": 26.606666666666666,
+      "requestsPerSecond": 134.64991023339317
+    },
+    {
+      "version": "antes",
+      "threads": 5,
+      "repeat": 3,
+      "samples": 150,
+      "errors": 0,
+      "p50": 30,
+      "p95": 45.44999999999999,
+      "mean": 31.786666666666665,
+      "requestsPerSecond": 108.61694424330196
+    },
+    {
+      "version": "antes",
+      "threads": 10,
+      "repeat": 1,
+      "samples": 300,
+      "errors": 0,
+      "p50": 55,
+      "p95": 67,
+      "mean": 55.943333333333335,
+      "requestsPerSecond": 147.56517461878997
+    },
+    {
+      "version": "antes",
+      "threads": 10,
+      "repeat": 2,
+      "samples": 300,
+      "errors": 0,
+      "p50": 57,
+      "p95": 72.94999999999999,
+      "mean": 58.6,
+      "requestsPerSecond": 141.11006585136406
+    },
+    {
+      "version": "antes",
+      "threads": 10,
+      "repeat": 3,
+      "samples": 300,
+      "errors": 0,
+      "p50": 53,
+      "p95": 66,
+      "mean": 54.39666666666667,
+      "requestsPerSecond": 153.21756894790602
+    },
+    {
+      "version": "despues",
+      "threads": 1,
+      "repeat": 1,
+      "samples": 30,
+      "errors": 0,
+      "p50": 5,
+      "p95": 22.649999999999974,
+      "mean": 5.966666666666667,
+      "requestsPerSecond": 72.28915662650603
+    },
+    {
+      "version": "despues",
+      "threads": 1,
+      "repeat": 2,
+      "samples": 30,
+      "errors": 0,
+      "p50": 4,
+      "p95": 23.549999999999972,
+      "mean": 5.866666666666666,
+      "requestsPerSecond": 82.64462809917356
+    },
+    {
+      "version": "despues",
+      "threads": 1,
+      "repeat": 3,
+      "samples": 30,
+      "errors": 0,
+      "p50": 5,
+      "p95": 21.04999999999998,
+      "mean": 6.166666666666667,
+      "requestsPerSecond": 79.36507936507937
+    },
+    {
+      "version": "despues",
+      "threads": 5,
+      "repeat": 1,
+      "samples": 150,
+      "errors": 0,
+      "p50": 10,
+      "p95": 17.349999999999966,
+      "mean": 11.553333333333333,
+      "requestsPerSecond": 224.2152466367713
+    },
+    {
+      "version": "despues",
+      "threads": 5,
+      "repeat": 2,
+      "samples": 150,
+      "errors": 0,
+      "p50": 10,
+      "p95": 15,
+      "mean": 10.94,
+      "requestsPerSecond": 241.93548387096774
+    },
+    {
+      "version": "despues",
+      "threads": 5,
+      "repeat": 3,
+      "samples": 150,
+      "errors": 0,
+      "p50": 9,
+      "p95": 15,
+      "mean": 10.78,
+      "requestsPerSecond": 256.4102564102564
+    },
+    {
+      "version": "despues",
+      "threads": 10,
+      "repeat": 1,
+      "samples": 300,
+      "errors": 0,
+      "p50": 16,
+      "p95": 25.94999999999999,
+      "mean": 17.826666666666668,
+      "requestsPerSecond": 278.81040892193306
+    },
+    {
+      "version": "despues",
+      "threads": 10,
+      "repeat": 2,
+      "samples": 300,
+      "errors": 0,
+      "p50": 18,
+      "p95": 43.94999999999999,
+      "mean": 20.93,
+      "requestsPerSecond": 273.224043715847
+    },
+    {
+      "version": "despues",
+      "threads": 10,
+      "repeat": 3,
+      "samples": 300,
+      "errors": 0,
+      "p50": 9,
+      "p95": 22.59999999999991,
+      "mean": 9.976666666666667,
+      "requestsPerSecond": 525.3940455341506
+    }
+  ],
+  "summary": [
+    {
+      "threads": 1,
+      "samplesPerVersion": 90,
+      "p95Before": 22.649999999999974,
+      "p95After": 22.649999999999974,
+      "improvement": 0,
+      "p50Before": 6,
+      "p50After": 5,
+      "errorsBefore": 0,
+      "errorsAfter": 0
+    },
+    {
+      "threads": 5,
+      "samplesPerVersion": 450,
+      "p95Before": 45.44999999999999,
+      "p95After": 15,
+      "improvement": 66.996699669967,
+      "p50Before": 25,
+      "p50After": 10,
+      "errorsBefore": 0,
+      "errorsAfter": 0
+    },
+    {
+      "threads": 10,
+      "samplesPerVersion": 900,
+      "p95Before": 67,
+      "p95After": 25.94999999999999,
+      "improvement": 61.26865671641792,
+      "p50Before": 55,
+      "p50After": 16,
+      "errorsBefore": 0,
+      "errorsAfter": 0
+    }
+  ]
+}

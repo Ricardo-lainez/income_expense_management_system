@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>body{margin:0;background:#fff;color:#111;font:23px Arial}main{box-sizing:border-box;width:1500px;padding:28px}h1{font-size:28px;margin:0 0 14px}p{margin:10px 0 18px;font-size:21px}pre{font:24px/1.35 Consolas,monospace;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.command{font-size:25px;font-weight:600}.note{font-size:19px;color:#444}</style><main><h1>Regresión real antes y después</h1><pre class="command">node --test qa/pdca/verify.test.mjs</pre><pre>ANTES
+ok 1 - C01 Registro crea 13 categorias sin depender del GET
+not ok 2 - C02 Diez GET repiten contenido y orden sin escrituras
+ok 3 - C03 Filtros retornan 8 gastos y 5 ingresos ordenados por MongoDB
+ok 4 - C04 Restablecer restaura 13 categorias y conserva las del otro usuario
+ok 5 - C05 JWT aisla cuentas y token invalido recibe 401
+ok 6 - C06 Cuenta antigua vacia se inicializa una vez fuera del GET
+not ok 7 - C07 Filtro invalido rechaza 400 sin consultar ni escribir
+not ok 8 - C08 El listado no recrea una categoria eliminada por el usuario
+# tests 8
+# pass 5
+# fail 3
+# duration_ms 2842.7561
+
+DESPUÉS
+ok 1 - C01 Registro crea 13 categorias sin depender del GET
+ok 2 - C02 Diez GET repiten contenido y orden sin escrituras
+ok 3 - C03 Filtros retornan 8 gastos y 5 ingresos ordenados por MongoDB
+ok 4 - C04 Restablecer restaura 13 categorias y conserva las del otro usuario
+ok 5 - C05 JWT aisla cuentas y token invalido recibe 401
+ok 6 - C06 Cuenta antigua vacia se inicializa una vez fuera del GET
+ok 7 - C07 Filtro invalido rechaza 400 sin consultar ni escribir
+ok 8 - C08 El listado no recrea una categoria eliminada por el usuario
+# tests 8
+# pass 8
+# fail 0
+# duration_ms 2123.1266</pre><p class="note">Extractos de los registros TAP completos pruebas_antes.log y pruebas_despues.log.</p></main>

@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-15T17:55:03.953Z",
+  "version": "antes",
+  "requests": [
+    {
+      "request": 1,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 2,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 3,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 4,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 5,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 6,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 7,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 8,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 9,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    },
+    {
+      "request": 10,
+      "status": 200,
+      "categories": 8,
+      "updateOne": 13,
+      "find": 1,
+      "total": 14
+    }
+  ]
+}

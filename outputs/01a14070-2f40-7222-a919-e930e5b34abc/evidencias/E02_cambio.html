@@ -1,0 +1,7 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>body{margin:0;background:#fff;color:#111;font:23px Arial}main{box-sizing:border-box;width:1500px;padding:28px}h1{font-size:28px;margin:0 0 14px}p{margin:10px 0 18px;font-size:21px}pre{font:24px/1.35 Consolas,monospace;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.command{font-size:25px;font-weight:600}.note{font-size:19px;color:#444}</style><main><h1>Cambio en categoryService.js de la copia local</h1><pre class="command">node qa/pdca/prepare.mjs apply</pre><pre>@@ -114,7 +114,6 @@ class CategoryService {
+   }
+ 
+   async getUserCategories(userId, filters = {}) {
+-    await ensureDefaultCategoriesForUser(userId);
+ 
+     const query = { userId };</pre><p class="note">Fuente: cambio.diff obtenido con git diff --no-index entre las dos copias del servicio.</p></main>
