@@ -1,6 +1,3 @@
-import { jsPDF } from 'jspdf';
-import * as XLSX from 'xlsx';
-
 /**
  * Servicio de Exportación de Reportes
  * Maneja exportación a PDF y Excel con validación y error handling
@@ -48,6 +45,7 @@ export const exportToPDF = async (data, period) => {
       throw new Error('Período inválido');
     }
 
+    const { jsPDF } = await import('jspdf');
     // Try to load the autoTable plugin dynamically (optional). If not available, we'll use a fallback.
     try {
       // eslint-disable-next-line no-undef
@@ -169,6 +167,7 @@ export const exportToExcel = async (data, period) => {
     }
 
     
+    const XLSX = await import('xlsx');
     // Crear workbook
     const workbook = XLSX.utils.book_new();
     
